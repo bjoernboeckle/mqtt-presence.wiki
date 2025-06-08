@@ -5,7 +5,8 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0) 
 [![Build](https://github.com/bjoernboeckle/mqtt-presence/actions/workflows/ci.yml/badge.svg)](https://github.com/bjoernboeckle/mqtt-presence/actions)
 
-<img src="docs/images/logo.png" alt="mqtt_presence logo" width="128">
+<img src="https://github.com/bjoernboeckle/mqtt-presence/blob/main/docs/images/logo.png" alt="mqtt_presence logo" width="128">
+
 
 **mqtt-presence** is a lightweight Python-based presence indicator for MQTT systems. Originally designed for Raspberry Pi environments, it now supports Windows, Linux. It reports the online status of a device (e.g., a PC) and listens for shutdown or restart commands.  
 It is especially useful in smart home environments such as [Home Assistant](https://www.home-assistant.io/) in combination with a mqtt broker.
@@ -152,7 +153,7 @@ Apply configuration needs to executed to apply changed settings!
 On this page app base settings can be changed:
 
 
-<img src="docs/images/mqtt-presence-webui.png" alt="mqtt_presence Web UI screenshot" width="800">
+<img src="https://github.com/bjoernboeckle/mqtt-presence/blob/main/docs/images/mqtt-presence-webui.png" alt="mqtt_presence Web UI screenshot" width="800">
 
 
 | Parameter     | Description                                                                            |
@@ -170,7 +171,7 @@ On this page app base settings can be changed:
 
 This pages is used to configure mqtt connection and settings.
 
-<img src="docs/images/mqtt-presence-webui-mqtt.png" alt="mqtt_presence Web UI screenshot" width="800">
+<img src="https://github.com/bjoernboeckle/mqtt-presence/blob/main/docs/images/mqtt-presence-webui-mqtt.png" alt="mqtt_presence Web UI screenshot" width="800">
 
 
 | Parameter     | Description                                                                            |
